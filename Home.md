@@ -6,7 +6,7 @@ His need to create once and forget about it. If we need this object we can alway
 If you are using multi-threaded parsing the streams will be created with each new object myhtml_t. I recommend creating it in your program only once.
 In other words, this object (myhtml_t) needs to store information about threads and create myhtml_tree_t objects.
 
-It is worth noting that myhtml_t object thread-safe. You can create this object in the main stream, and then used to create myhtml_tree_t objects in other threads.
+It is worth noting that myhtml_t object thread-safe. You can create this object in the main thread, and then used to create myhtml_tree_t objects in other threads.
 
 **Next**, we need to create myhtml_tree_t object and it can be done in different ways:
 
