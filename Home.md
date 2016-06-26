@@ -35,7 +35,7 @@ myhtml_init(myhtml, MyHTML_OPTIONS_DEFAULT, 1, 0);
 myhtml_tree_t* tree = myhtml_tree_create();
 myhtml_tree_init(tree, myhtml);
 
-for(size_t i; i < 10000; i++) {
+for(size_t i = 0; i < 10000; i++) {
     myhtml_parse(tree, MyHTML_ENCODING_UTF_8, res[i].html, res[i].size);
     
     // do you need
@@ -58,7 +58,7 @@ myhtml_destroy(myhtml);
 myhtml_t* myhtml = myhtml_create();
 myhtml_init(myhtml, MyHTML_OPTIONS_DEFAULT, 1, 0);
 
-for(size_t i; i < 10000; i++) {
+for(size_t i = 0; i < 10000; i++) {
     myhtml_tree_t* tree = myhtml_tree_create();
     myhtml_tree_init(tree, myhtml);
     
