@@ -36,8 +36,8 @@ myhtml_node_text
 myhtml_node_namespace
 myhtml_node_tag_id
 myhtml_node_is_close_self
-myhtml_node_raw_pasition
-myhtml_node_element_pasition
+myhtml_node_raw_position
+myhtml_node_element_position
 myhtml_node_string
 ```
 
